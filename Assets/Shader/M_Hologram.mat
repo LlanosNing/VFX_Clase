@@ -53,15 +53,16 @@ Material:
     m_Floats:
     - _Breathing_Speed: 5
     - _Flicker_Intensity: 0.35
-    - _Fresnel_Intensity: 1.15
+    - _Fresnel_Intensity: 2.58
     - _QueueControl: 0
     - _QueueOffset: 0
-    - _Scan_Lines_Amount: 17.89
-    - _Scan_Lines_Intensity: 1.53
+    - _Scan_Lines_Amount: 34.82
+    - _Scan_Lines_Intensity: 2.6
+    - _Vertex_Offset: 0.05
     m_Colors:
-    - _Fresnel_Color: {r: 0, g: 3.6480827, b: 11.984316, a: 1}
+    - _Fresnel_Color: {r: 0, g: 16.76218, b: 55.065434, a: 1}
     - _Scan_Lines: {r: 1, g: 1, b: 0, a: 0}
-    - _Scan_Lines_Speed: {r: 0, g: 0.3, b: 0, a: 0}
+    - _Scan_Lines_Speed: {r: 0, g: 0.1, b: 0, a: 0}
     - _Scan_Lines_Tiling: {r: 1, g: 1, b: 0, a: 0}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
