@@ -58,6 +58,7 @@ Material:
     - _QueueOffset: 0
     - _Scan_Lines_Amount: 34.82
     - _Scan_Lines_Intensity: 2.6
+    - _UseBreathing: 0
     - _Vertex_Offset: 0.05
     m_Colors:
     - _Fresnel_Color: {r: 0, g: 16.76218, b: 55.065434, a: 1}

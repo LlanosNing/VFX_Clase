@@ -1544,7 +1544,7 @@
     "m_Title": "Z Depth Mask",
     "m_Position": {
         "x": -1761.9998779296875,
-        "y": -261.9999694824219
+        "y": -262.0
     }
 }
 
@@ -1737,7 +1737,7 @@
     "m_ZTestMode": 4,
     "m_ZWriteControl": 0,
     "m_AlphaMode": 0,
-    "m_RenderFace": 2,
+    "m_RenderFace": 0,
     "m_AlphaClip": false,
     "m_CastShadows": false,
     "m_ReceiveShadows": true,
