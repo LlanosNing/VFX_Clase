@@ -24,12 +24,20 @@ Material:
   m_SavedProperties:
     serializedVersion: 3
     m_TexEnvs:
+    - _Cubemap:
+        m_Texture: {fileID: 8900000, guid: e57d72afc40f4b548b0036cf3bec157e, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
     - _HoloTex:
-        m_Texture: {fileID: 2800000, guid: a8840e81f6670bb4ea883f74f24585cb, type: 3}
+        m_Texture: {fileID: 2800000, guid: 4463bb551e5caba4f9235974044d3fe7, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _MainTex:
-        m_Texture: {fileID: 0}
+        m_Texture: {fileID: 2800000, guid: a8840e81f6670bb4ea883f74f24585cb, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MaskMap:
+        m_Texture: {fileID: 2800000, guid: ec6949bd9c523b84e86ecdb46bb3742e, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - unity_Lightmaps:
@@ -47,8 +55,10 @@ Material:
     m_Ints: []
     m_Floats:
     - _BlendOpacity: 1
-    - _DistortionAmount: 0
+    - _DistortionAmount: 20
     - _DistortionOffset: 0.8
+    - _Float: 3.82
+    - _Float_1: 2.52
     - _NoiseStrength: 0.28
     - _QueueControl: 0
     - _QueueOffset: 0
