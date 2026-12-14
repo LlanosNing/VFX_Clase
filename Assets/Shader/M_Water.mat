@@ -42,13 +42,23 @@ Material:
     - _Foam_Diffuse: 2
     - _Foam_Noise_Scale: 25.3
     - _Foam_Offset: 21
+    - _Metallic: 0.4
+    - _Normal_Size: 0.002
+    - _Normal_Speed: 0
+    - _Normal_Strength: 600
     - _Power: 2
     - _QueueControl: 0
     - _QueueOffset: 0
+    - _Ripple_Intensity: 5.07
+    - _Ripple_Scale: 12.73
+    - _Ripple_Speed: 1
+    - _Smoothness: 1
     m_Colors:
     - _Foam_Color: {r: 0.9395693, g: 0.96088874, b: 0.9622642, a: 1}
     - _Foam_Noise_Speed: {r: 0.01, g: 0.01, b: 0, a: 0}
-    - _Water_Color: {r: 0.03529412, g: 0.5019608, b: 0.48811093, a: 1}
+    - _Normal_Speed: {r: 0, g: 0.1, b: 0, a: 0}
+    - _Ripple_Color: {r: 0.5286579, g: 0.8301887, b: 0.8213201, a: 1}
+    - _Water_Color: {r: 0.018689938, g: 0.45339748, b: 0.5660378, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
 --- !u!114 &3636774720306027862
