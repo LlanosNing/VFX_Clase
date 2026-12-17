@@ -42,20 +42,29 @@ Material:
         m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats:
-    - _Depth_Diffuse: 1
-    - _Depth_Offset: 8.4
-    - _Doam_Falloff: 2.47
-    - _Foam_Amount: 0.6
+    - _Depth_Diffuse: 0.18
+    - _Depth_Offset: 3.93
+    - _Doam_Falloff: 0.55
+    - _Foam_Amount: 1.58
+    - _Foam_Cutout: 0.6
     - _Foam_Edge_Width: 0
     - _Foam_Input_Value: 1
     - _Foam_Offset: 38.21
     - _Foam_Tiling: 1
+    - _Pattern_Cutout: 0.9
+    - _Pattern_Scale: 12.77
+    - _Pattern_Speed: 0.2
     - _QueueControl: 0
     - _QueueOffset: 0
+    - _Smoothness: 0
+    - _WaveIntensity: 0.03
+    - _WaveSpeed: 1.5
+    - _Wave_Speed: 1
     m_Colors:
     - _Depth_Color: {r: 1, g: 1, b: 1, a: 1}
     - _Foam_Color: {r: 1, g: 1, b: 1, a: 1}
-    - _Foam_Speed: {r: -0.1, g: -0.1, b: 0, a: 0}
+    - _Foam_Speed: {r: -0.01, g: -0.1, b: 0, a: 0}
+    - _Pattern_Color: {r: 1, g: 1, b: 1, a: 1}
     - _Water_Base_Color: {r: 0.0039215437, g: 0.4015242, b: 0.9607843, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
